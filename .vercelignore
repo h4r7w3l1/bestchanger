@@ -1,0 +1,8 @@
+.git
+.env
+python_app/
+docker-compose.yaml
+init.sql
+.dockerignore
+.gitattributes
+LICENSE
