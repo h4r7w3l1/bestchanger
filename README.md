@@ -58,7 +58,7 @@ python -m scanner
 
 Схему накатить один раз: `python -m scanner migrate` с Supabase URL в `.env`, либо выполнить `sql/schema.sql` в SQL Editor.
 
-Деплой: `vercel --prod` или привязка репозитория. Ручка `api/run.py`, `maxDuration` 300.
+Деплой: `vercel --prod` или привязка репозитория. Вход задан в `pyproject.toml` как `api.run:handler`, лимит функции 300 секунд.
 
 ```bash
 curl -H "Authorization: Bearer $RUN_SECRET" \
