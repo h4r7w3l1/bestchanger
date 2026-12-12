@@ -1,2 +1,14 @@
+[project]
+name = "bestchanger"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg2-binary==2.9.13",
+    "requests[socks]==2.34.2",
+    "httpx[http2]==0.29.0",
+    "dnspython==2.9.2",
+    "python-dotenv==1.2.4",
+]
+
 [tool.vercel]
 entrypoint = "api.run:handler"
