@@ -1,9 +1,0 @@
-mysql-connector-python
-urllib3
-requests[socks]
-httpx
-httpx[http2]
-aiomysql
-dnspython
-python-telegram-bot
-geoip2
